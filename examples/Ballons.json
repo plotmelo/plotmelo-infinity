@@ -1,0 +1,386 @@
+{
+  "titre": "Les trois mots",
+  "roles": {
+    "Jules": {
+      "haut": "167EA3",
+      "coupe": "meche",
+      "capuche": true
+    },
+    "maman": {
+      "haut": "C63851",
+      "peau": "D8875A",
+      "cheveux": "482336",
+      "coupe": "chignon",
+      "visage": "coeur",
+      "lunettes": true,
+      "voix": "jessica"
+    },
+    "Milo": {
+      "coupe": "frise",
+      "peau": "965134",
+      "haut": "F09522",
+      "cheveux": "321F2E"
+    }
+  },
+  "duree": 46,
+  "debit": 1.015,
+  "gain_musique": -3,
+  "plans": [
+    {
+      "texte": "Dans cette ville, chaque mensonge fait pousser un ballon.",
+      "lieu": "rue",
+      "acteurs": [
+        {
+          "id": "Milo",
+          "emotion": "gene",
+          "avant": 0,
+          "ballons": 1
+        }
+      ],
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ],
+      "instant": 0.53,
+      "son": "pop",
+      "accent": [
+        "mensonge",
+        "ballon"
+      ]
+    },
+    {
+      "texte": "Au cinquième, tu décolles.",
+      "lieu": "rue",
+      "acteurs": [
+        {
+          "id": "Milo",
+          "emotion": "peur",
+          "avant": 4,
+          "ballons": 5,
+          "action": "envol",
+          "monte": 5
+        }
+      ],
+      "instant": 0.28,
+      "camera": [
+        0.7,
+        2.83,
+        8,
+        0,
+        2.61,
+        0,
+        1.11
+      ],
+      "son": "vent"
+    },
+    {
+      "texte": "Mon voisin avait juré qu'il adorait le sport.",
+      "lieu": "ciel",
+      "acteurs": [
+        {
+          "id": "Milo",
+          "emotion": "peur",
+          "ballons": 5,
+          "action": "envol",
+          "monte": 0.65
+        }
+      ],
+      "camera": [
+        0.7,
+        2.83,
+        8,
+        0,
+        2.61,
+        0,
+        1.11
+      ]
+    },
+    {
+      "texte": "On l'a récupéré jeudi.",
+      "lieu": "mer",
+      "acteurs": [
+        {
+          "id": "Milo",
+          "emotion": "decu",
+          "action": "assis"
+        }
+      ],
+      "heure": "soir",
+      "son": "coup"
+    },
+    {
+      "texte": "Chez nous, maman n'avait jamais eu un seul ballon.",
+      "lieu": "salon",
+      "acteurs": [
+        {
+          "id": "maman",
+          "emotion": "joie",
+          "action": "salut",
+          "angle": -0.23
+        }
+      ],
+      "vie": true
+    },
+    {
+      "texte": "Puis un soir, tout a changé.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "maman",
+          "emotion": "pleurs",
+          "action": "essuie"
+        }
+      ],
+      "heure": "soir",
+      "cadre": "reaction"
+    },
+    {
+      "texte": "J’ai entendu ses sanglots depuis le salon.",
+      "lieu": "salon",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "peur",
+          "x": -1.38,
+          "angle": 1.32,
+          "action": "course",
+          "fin": [
+            1.36,
+            0,
+            0
+          ]
+        }
+      ],
+      "cadre": "large",
+      "son": "pas",
+      "heure": "soir"
+    },
+    {
+      "texte": "Maman, ça va ?",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "doute",
+          "x": -0.81
+        },
+        {
+          "id": "maman",
+          "emotion": "triste",
+          "x": 0.81
+        }
+      ],
+      "role": "Jules",
+      "heure": "soir",
+      "musique": 0.33
+    },
+    {
+      "texte": "Oui, mon grand. Tout va bien.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "maman",
+          "emotion": "force",
+          "de": "triste",
+          "avant": 0,
+          "ballons": 1
+        }
+      ],
+      "role": "maman",
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ],
+      "son": "pop",
+      "instant": 0.74,
+      "heure": "soir"
+    },
+    {
+      "texte": "J'ai regardé le plafond. Un ballon rouge.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "choc",
+          "x": -0.81,
+          "regard": -1
+        },
+        {
+          "id": "maman",
+          "emotion": "gene",
+          "x": 0.81,
+          "ballons": 1
+        }
+      ],
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ],
+      "heure": "soir"
+    },
+    {
+      "texte": "Alors j'ai répété les trois mots qui l'avaient tant blessée.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "triste"
+        }
+      ],
+      "heure": "soir",
+      "cadre": "reaction",
+      "musique": 0.45
+    },
+    {
+      "texte": "Je te déteste.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "triste",
+          "de": "honte",
+          "avant": 0,
+          "ballons": 1
+        }
+      ],
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ],
+      "instant": 0.55,
+      "son": "pop",
+      "heure": "soir",
+      "role": "Jules",
+      "musique": 0.15,
+      "pause": 0.45
+    },
+    {
+      "texte": "Elle a levé les yeux. Cette fois, le ballon était à moi.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "gene",
+          "x": -0.69,
+          "ballons": 1
+        },
+        {
+          "id": "maman",
+          "emotion": "choc",
+          "x": 0.69,
+          "ballons": 1,
+          "regard": -1
+        }
+      ],
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ],
+      "heure": "soir"
+    },
+    {
+      "texte": "Et le reste ? Tu peux le répéter aussi ?",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "maman",
+          "emotion": "tendre",
+          "action": "demande",
+          "ballons": 1
+        }
+      ],
+      "heure": "soir",
+      "cadre": "reaction",
+      "role": "maman",
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ]
+    },
+    {
+      "texte": "J'aurais préféré avoir une autre maman.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "triste",
+          "avant": 1,
+          "ballons": 2
+        }
+      ],
+      "role": "Jules",
+      "camera": [
+        0.2,
+        2.25,
+        7,
+        0,
+        2.05,
+        0,
+        1.14
+      ],
+      "instant": 0.7,
+      "son": "pop",
+      "heure": "soir"
+    },
+    {
+      "texte": "Pour la première fois, elle a souri en me voyant mentir.",
+      "lieu": "chambre",
+      "acteurs": [
+        {
+          "id": "Jules",
+          "emotion": "soulage",
+          "x": -0.9,
+          "ballons": 2
+        },
+        {
+          "id": "maman",
+          "emotion": "joie",
+          "x": 0.92,
+          "de": "tendre",
+          "ballons": 1
+        }
+      ],
+      "heure": "soir",
+      "instant": 0.44,
+      "camera": [
+        0.13,
+        2.4,
+        8,
+        0,
+        2.12,
+        0,
+        1.21
+      ]
+    }
+  ]
+}

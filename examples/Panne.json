@@ -1,0 +1,89 @@
+{
+  "titre": "Service après-vente",
+  "lieu": "salon",
+  "duree": 15,
+  "plans": [
+    {
+      "role": "Léo",
+      "texte": "Bonjour. Je voudrais rendre mon réveil.",
+      "acteurs": [
+        {
+          "id": "Léo",
+          "emotion": "serieux",
+          "objet": "appel"
+        }
+      ],
+      "sons": [
+        {
+          "nom": "sonnerie",
+          "t": 0,
+          "volume": 0.39
+        }
+      ]
+    },
+    {
+      "role": "Emma",
+      "texte": "Il ne sonne plus ?",
+      "acteurs": [
+        {
+          "id": "Emma",
+          "emotion": "doute",
+          "objet": "appel"
+        }
+      ],
+      "cadre": "reaction"
+    },
+    {
+      "role": "Léo",
+      "texte": "Si, tous les jours à sept heures.",
+      "acteurs": [
+        {
+          "id": "Léo",
+          "emotion": "decu",
+          "objet": "appel"
+        }
+      ],
+      "lieu": "chambre"
+    },
+    {
+      "role": "Emma",
+      "texte": "Du coup, c'est quoi le problème ?",
+      "acteurs": [
+        {
+          "id": "Emma",
+          "emotion": "confusion",
+          "objet": "appel"
+        }
+      ],
+      "lieu": "salon"
+    },
+    {
+      "role": "Léo",
+      "texte": "Ben justement. Il me réveille.",
+      "cadre": "reaction",
+      "acteurs": [
+        {
+          "id": "Léo",
+          "emotion": "colere",
+          "objet": "appel"
+        }
+      ],
+      "lieu": "chambre",
+      "musique": 0.25
+    },
+    {
+      "role": "Emma",
+      "texte": "",
+      "rire": "bref",
+      "duree": 1.24,
+      "acteurs": [
+        {
+          "id": "Emma",
+          "emotion": "rire",
+          "objet": "appel"
+        }
+      ],
+      "lieu": "salon"
+    }
+  ]
+}

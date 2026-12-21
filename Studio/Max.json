@@ -1,0 +1,210 @@
+{
+  "titre": "Le coupable",
+  "gain_musique": -5,
+  "vivant": true,
+  "roles": {
+    "lou": {
+      "voix": "estelle",
+      "haut": "CB3747",
+      "cheveux": "442237",
+      "peau": "F3AF79",
+      "coupe": "queue",
+      "visage": "coeur",
+      "tenue": "college",
+      "iris": "2A9982"
+    },
+    "sam": {
+      "voix": "marius",
+      "haut": "247AAB",
+      "peau": "DE9058",
+      "cheveux": "321E30",
+      "coupe": "meche",
+      "capuche": true,
+      "visage": "carre",
+      "iris": "3592A5"
+    }
+  },
+  "plans": [
+    {
+      "lieu": "salon",
+      "role": "lou",
+      "texte": "Sam, t’as mangé mon poisson rouge ?",
+      "camera": [
+        0.52,
+        2.2,
+        3.87,
+        0,
+        2.03,
+        0,
+        1.31
+      ],
+      "acteurs": [
+        {
+          "id": "lou",
+          "parle": true,
+          "emotion": "doute",
+          "de": "choc",
+          "yeux": 0.65,
+          "angle": 0.22,
+          "jeu": "question"
+        }
+      ]
+    },
+    {
+      "lieu": "salon",
+      "role": "sam",
+      "verifier_mains": true,
+      "texte": "Mais enfin, je suis végétarien !",
+      "camera": [
+        0.1,
+        1.8,
+        6.78,
+        0,
+        1.57,
+        0,
+        1.03
+      ],
+      "acteurs": [
+        {
+          "id": "lou",
+          "emotion": "colere",
+          "x": -0.91,
+          "angle": 0.78,
+          "yeux": 1,
+          "action": "pointer",
+          "jeu": "accuse"
+        },
+        {
+          "id": "sam",
+          "x": 0.91,
+          "angle": -0.76,
+          "yeux": -1,
+          "emotion": "choc",
+          "parle": true,
+          "main": -1,
+          "jeu": "proteste"
+        }
+      ]
+    },
+    {
+      "lieu": "salon",
+      "texte": "",
+      "duree": 1.83,
+      "instant": 0.16,
+      "role": "sam",
+      "camera": [
+        -0.17,
+        2,
+        4.7,
+        0,
+        1.86,
+        0,
+        1.29
+      ],
+      "acteurs": [
+        {
+          "id": "sam",
+          "emotion": "rire",
+          "de": "retenir",
+          "jeu": "rire"
+        }
+      ],
+      "rire": "fort"
+    },
+    {
+      "lieu": "salon",
+      "role": "sam",
+      "texte": "Attends, c’est quoi par terre ?",
+      "duree": 2.35,
+      "camera": [
+        0,
+        1.58,
+        7.03,
+        0,
+        1.36,
+        0,
+        1.025
+      ],
+      "sons": [
+        {
+          "nom": "coup",
+          "t": 0.68
+        }
+      ],
+      "acteurs": [
+        {
+          "id": "sam",
+          "emotion": "peur",
+          "regard": 0.9,
+          "x": 0.42,
+          "parle": true,
+          "jeu": "chute"
+        }
+      ]
+    },
+    {
+      "lieu": "salon",
+      "role": "lou",
+      "texte": "Mon pauvre Bouboule…",
+      "duree": 2.1,
+      "camera": [
+        0.06,
+        2,
+        3.7,
+        0,
+        1.98,
+        0,
+        1.35
+      ],
+      "acteurs": [
+        {
+          "id": "lou",
+          "emotion": "pleurs",
+          "de": "triste",
+          "jeu": "sanglot",
+          "parle": true,
+          "regard": 0.5
+        }
+      ]
+    },
+    {
+      "lieu": "salon",
+      "role": "sam",
+      "texte": "Max, recrache ça.",
+      "duree": 2.4,
+      "camera": [
+        0.4,
+        1.73,
+        5.55,
+        0,
+        1.26,
+        0,
+        1.21
+      ],
+      "chat": {
+        "couleur": "393149",
+        "poisson": true,
+        "p": [
+          0.33,
+          0.051,
+          0.48
+        ],
+        "controle": true
+      },
+      "acteurs": [
+        {
+          "id": "sam",
+          "x": -0.4,
+          "angle": 0.21,
+          "emotion": "doute",
+          "regard": 1,
+          "yeux": 0.85,
+          "action": "caresse",
+          "jeu": "caresse",
+          "parle": true
+        }
+      ],
+      "sy": 0.115
+    }
+  ]
+}

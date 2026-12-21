@@ -1,0 +1,18 @@
+{
+  "format": "horizontal",
+  "lieu": "parc",
+  "plans": [
+    {
+      "role": "Paul",
+      "texte": "Tu entends cet écho ?"
+    },
+    {
+      "role": "Julie",
+      "texte": "Quel écho ?"
+    },
+    {
+      "role": "Paul",
+      "texte": "Exactement !"
+    }
+  ]
+}
